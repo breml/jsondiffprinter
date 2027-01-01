@@ -1,13 +1,13 @@
 module github.com/breml/jsondiffprinter/cmd
 
-go 1.25
+go 1.26.0
 
 require (
 	github.com/breml/jsondiffprinter v0.0.11
 	github.com/qri-io/jsonpointer v0.1.1
 	github.com/snorwin/jsonpatch v1.5.0
 	github.com/wI2L/jsondiff v0.7.2
-	golang.org/x/tools v0.30.0
+	golang.org/x/tools v0.54.0
 )
 
 require (
