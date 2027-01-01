@@ -1,0 +1,9 @@
+---
+
+version: "2"
+
+linters:
+  exclusions:
+    presets:
+      # Do not require error checks for e.g. fmt.Fprint* and Flush.
+      - std-error-handling

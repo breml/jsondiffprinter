@@ -76,7 +76,7 @@ func main0(osArgs []string) error {
 					case "diff", "terraform":
 						return nil
 					default:
-						return fmt.Errorf(`Flag "--format" value %q is not allowed, supported values: diff, terraform`, s)
+						return fmt.Errorf(`flag "--format" value %q is not allowed, supported values: diff, terraform`, s)
 					}
 				},
 			},
@@ -92,7 +92,7 @@ func main0(osArgs []string) error {
 					case "cameront", "herkyl", "mattbaird", "mianxiang", "snorwin", "victorlowther", "victorlowther-paranoid", "wi2l":
 						return nil
 					default:
-						return fmt.Errorf(`Flag "--patchlib" value %q is not allowed, supported values: cameront, herkyl, mattbaird, MianXiang, snorwin, VictorLowther, VictorLowther-paranoid, wI2L`, s)
+						return fmt.Errorf(`flag "--patchlib" value %q is not allowed, supported values: cameront, herkyl, mattbaird, MianXiang, snorwin, VictorLowther, VictorLowther-paranoid, wI2L`, s)
 					}
 				},
 			},
