@@ -1,6 +1,6 @@
 module github.com/breml/jsondiffprinter/examples
 
-go 1.22.3
+go 1.26.0
 
 require (
 	github.com/breml/jsondiffprinter v0.0.11
